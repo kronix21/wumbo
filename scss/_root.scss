@@ -1,0 +1,14 @@
+$primary: #3B82F6;
+$dark: #193766;
+$muted: #697B98;
+$primary-light: #C6DBFF;
+$muted-light: #FFFFFFCC;
+$dark-muted: #19376666;
+
+@mixin shadowPrimary() {
+    box-shadow: 0 30px 60px #3B82F640;
+}
+
+@mixin shadowDark() {
+    box-shadow: 0 30px 60px #19376640;
+}
